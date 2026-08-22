@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.node_modules.lock
+screenshots/
+
+# Local environment and generated app-builder state
+.env
+.env.*
+!.env.example
+.grok/app-env.json
